@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Student-Card-Counter-App/static/css/main.85902459.css",
+    "main.js": "/Student-Card-Counter-App/static/js/main.54e2f40d.js",
+    "index.html": "/Student-Card-Counter-App/index.html",
+    "main.85902459.css.map": "/Student-Card-Counter-App/static/css/main.85902459.css.map",
+    "main.54e2f40d.js.map": "/Student-Card-Counter-App/static/js/main.54e2f40d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.85902459.css",
+    "static/js/main.54e2f40d.js"
+  ]
+}
